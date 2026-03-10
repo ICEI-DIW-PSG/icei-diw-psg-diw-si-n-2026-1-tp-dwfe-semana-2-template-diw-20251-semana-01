@@ -2,12 +2,14 @@
 
 ## Informações Gerais
 
-Nome:
-Matricula:
+Nome: Caíque Souza Alves
+Matricula: 2583022
 
 ## Tela de inspeção com navegador
 
-`<Coloque aqui o print da tela de inspeção do seu navegador>`
+![Cruzeiro](images/gigante.png)
+
+![index.html](images/print.png)
 
 
 
