@@ -3,13 +3,15 @@
 ## Informações Gerais
 
 Nome: Caíque Souza Alves
-Matricula: 2583022
+Matricula: 906543
 
 ## Tela de inspeção com navegador
 
 ![Cruzeiro](images/gigante.png)
 
 ![index.html](images/print.png)
+
+![index.html](images/curriculo.png)
 
 
 
